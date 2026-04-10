@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Latency: '+(+time.value/+req.value).toFixed(2)+' ms';}

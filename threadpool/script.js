@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Threads: '+(code.value.match(/Thread/g)||[]).length;}

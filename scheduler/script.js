@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Tasks/ms: '+(+tasks.value/+time.value).toFixed(2);}

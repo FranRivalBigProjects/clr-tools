@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Methods: '+(code.value.match(/method/g)||[]).length;}

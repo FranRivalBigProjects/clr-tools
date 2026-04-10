@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Alloc ops: '+(code.value.match(/new/g)||[]).length;}
